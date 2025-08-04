@@ -1,0 +1,31 @@
+:root {
+    --primary-color: #4361ee;
+    --secondary-color: #3a0ca3;
+    --dark-color: #212529;
+    --light-color: #f8f9fa;
+    --danger-color: #ef233c;
+    --success-color: #2ec4b6;
+    --border-radius: 8px;
+    --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+} 
+ 
+ 
+ .login-button {
+    width:5rem;
+    padding: 0.8rem;
+    position:absolute;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: var(--border-radius);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.login-button:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-2px);
+}

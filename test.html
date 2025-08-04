@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Food Delivery Page</title>
+<style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #fff; }
+    .header { display: flex; justify-content: space-between; align-items: center; padding: 15px 30px; background: #fffdfd; box-shadow: 10px 10px 10px rgba(0,0,0,0.1); height: 4rem; }
+    .logo { font-size: 70px; color: rgb(252, 252, 252); font-weight: bold; }
+    .logo:hover {transform: scale(1.3); transition:  1s;}
+    .main {  display: flex;  text-align: center;font-size: 3rem; font-family: Arial, sans-serif; color: rgb(0, 0, 0);font-weight: bolder; }
+    .menu { display: flex; gap: 20px; font-size: 14px; color: #1f1414; font-size: larger; font-weight: bold; }
+    .menu div:hover  { transform: scale(1.6); transition: transform 0.3s; }
+    .main:hover { transform: scale(1.1); transition: transform 0.3s; }
+    .categories, .restaurants { padding: 30px 30px; }
+    .categories h2, .restaurants h2 { margin-bottom: 15px; }
+    .category-items, .restaurant-items {  display: flex; gap: 4rem; overflow-x: auto; padding-top: 3rem; padding-left: 2rem;padding-bottom:1rem ; text-align: center; font-size: 1.5rem; font-weight: bold;} 
+    .category:hover { text-align: center; min-width: 80px; box-shadow: 10rem 1rem 2rem rgba(10, 7, 7, 0.3); box-shadow: 0 4px 15px rgba(7, 6, 6, 0.3);  transform: scale(1.2); transition: transform 0.3s; }
+    .category img { width: 10rem; height: 7rem; border-radius: 50%; object-fit: cover ; align-content: center; }
+    .restaurant { width: 200px; border-radius: 30px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); background: #fff; padding-right: 10rem; }
+    .restaurant img { width: 100%; height: 130px; object-fit: cover; }
+    .restaurant-info { padding: 10px; }
+    .rating { color: rgb(218, 12, 12); font-weight: bold; font-size: 14px; }
+    .rs{    color: #28a745; font-size: 24px;font-weight: bold; text-shadow: black 10rem;}
+    .cat { font-size: 2rem; font-weight: bold; color: #333; margin-bottom: 20px;text-align: center ; padding-bottom:5 rem;padding-top: 3rem; }
+    .tap:active{ transform: scale(0.9);transition: transform 0.1s;}
+    
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+    <div class="logo">🍽️</div>
+    <div class="main">VARIETY HOTEL</div>
+    <div class="menu">
+        
+        <div >orders</div>
+        <div >review</div>
+        <div>profile</div>
+        <div >Cart</div>
+    </div>
+</div>
+<div>
+    <h1>agdywefywef</h1>
+    aekfbwef
+    <p>ewefdwwdwed</p>
+</div>
+
+
+<!-- Categories -->
+<div class="categories">
+    <h2 ><center>MENU'S</center></h2>
+    <div class="category-items">
+        <div class="category">
+            <img src="1.jpg" alt="Pizza">
+            <div>Pizzas</div>
+            <div class="rs">200$</div>
+            <div class="rating">5 • 35-40 mins</div>
+        </div>
+        <div class="category " >
+            <img src="2.jpg" alt="Shake">
+            <div>Shake</div>
+            <div class="rs">60$</div>
+            <div class="rating">4.9• 35-40 mins</div>
+        </div>
+        <div class="category">
+            <img src="3.jpg" alt="Noodles">
+            <div>Noodles</div>
+             <div class="rs">150$</div>
+             <div class="rating">4.6 • 35-40 mins</div>
+        </div>
+        <div class="category">
+            <img src="4.jpg" alt="Coffee">
+            <div>Coffee</div>
+            <div class="rs">200$</div>
+            <div class="rating">4.8 • 35-40 mins</div>
+            
+
+        </div>
+        <div class="category">
+            <img src="5.jpg" alt="Chinese">
+            <div>Chinese</div>
+            <div class="rs">150$</div>
+            <div class="rating">3.5 • 35-40 mins</div>
+        </div>
+        <div class="category">
+            <img src="6.jpg" alt="Pakoda">
+            <div>Pakoda</div>
+            <div class="rs">15$</div>
+            <div class="rating">5 • 35-40 mins</div>
+        </div>
+        <div class="category">
+            <img src="7.jpg" alt="Lassi">
+            <div>Lassi</div>
+            <div class="rs">110$</div>
+            <div class="rating">4.9 • 35-40 mins</div>
+        </div>
+    </div>
+</div>
+
+<!-- Restaurants -->
+ <h2 class="cat">Categories Of Foods</h2>
+<div class="restaurants">
+    
+    <div class="restaurant-items">
+        <div class="restaurant">
+            <img class="tap" src="c1.jpg" alt="Bakery World">
+            <div class="restaurant-info">
+                <div><strong>Alfham mandhi items</strong></div>
+                <div class="rating">4.5 • 40-45 mins</div>
+                <div>peri peri, polichach, etc..</div>
+            </div>
+        </div>
+        <div class="restaurant">
+            <img class="tap" src="c2.jpg" alt="Adil Hotel">
+            <div class="restaurant-info">
+                <div><strong>Biriyani Items</strong></div>
+                <div class="rating">4.3 • 35-40 mins</div>
+                <div>North Indian, Biryani</div>
+            </div>
+        </div>
+        <div class="restaurant">
+            <img class="tap" src="c3.jpg" alt="Sai Nath Restaurant">
+            <div class="restaurant-info">
+                <div><strong> White Rice </strong></div>
+                <div class="rating">4.4 • 35-40 mins</div>
+                <div>South Indian, </div>
+            </div>
+        </div>
+        <div class="restaurant">
+            <img class="tap" src="c4.jpg" alt="Dev International">
+            <div class="restaurant-info">
+                <div><strong>Juices </strong></div>
+                <div class="rating">4.3 • 55-60 mins</div>
+                <div>chikku,orange<br>apple,etc...</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

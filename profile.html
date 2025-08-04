@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile</title>
+    <link rel="stylesheet" href="profile.css">
+    
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">YourApp</div>
+             <button class="logout-btn" onclick="location.href='index.html'">back</button>
+            <button class="logout-btn" onclick="location.href='login.html'">Logout</button>
+           
+        </div>
+
+        <div class="profile-container">
+            <!-- Profile Card -->
+            <div class="profile-card">
+                <img src="https://placehold.co/150" alt="Professional photo of user smiling, medium length brown hair, wearing business casual attire" class="profile-avatar">
+                <h2 class="profile-name">Sarah Johnson</h2>
+                <p class="profile-title">Senior Developer</p>
+                
+                <div class="profile-social">
+                    <a href="#" class="social-icon">
+                        🌐
+                    </a>
+                    <a href="#" class="social-icon">
+                        𝕏
+                    </a>
+                    <a href="#" class="social-icon">
+                        in
+                    </a>
+                    <a href="#" class="social-icon">
+                        git
+                    </a>
+                </div>
+
+                <div class="profile-contact">
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        sarah.j@example.com
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📱</span>
+                        (555) 123-4567
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">🏢</span>
+                        San Francisco, CA
+                    </div>
+                </div>
+            </div>
+
+            <!-- Details Section -->
+            <div class="details-card">
+                <h3 class="section-title">Profile Information</h3>
+                
+                <div class="detail-item">
+                    <label class="detail-label">Full Name</label>
+                    <input type="text" class="detail-value" value="Sarah Michelle Johnson" readonly>
+                </div>
+                
+                <div class="detail-item">
+                    <label class="detail-label">Email Address</label>
+                    <input type="email" class="detail-value" value="sarah.j@example.com" readonly>
+                </div>
+                
+                <div class="detail-item">
+                    <label class="detail-label">Phone Number</label>
+                    <input type="tel" class="detail-value" value="(555) 123-4567" readonly>
+                </div>
+                
+                <div class="detail-item">
+                    <label class="detail-label">Location</label>
+                    <input type="text" class="detail-value" value="San Francisco, CA" readonly>
+                </div>
+                
+                <div class="detail-item">
+                    <label class="detail-label">Job Title</label>
+                    <input type="text" class="detail-value" value="Senior Developer" readonly>
+                </div>
+                
+                <div class="detail-item">
+                    <label class="detail-label">Department</label>
+                    <input type="text" class="detail-value" value="Engineering" readonly>
+                </div>
+
+                <button class="btn-primary">Edit Profile</button>
+            </div>
+        </div>
+
+        <!-- Stats Section -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon">📊</div>
+                <div class="stat-value">142</div>
+                <div class="stat-label">Projects</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">🏆</div>
+                <div class="stat-value">24</div>
+                <div class="stat-label">Achievements</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">👥</div>
+                <div class="stat-value">356</div>
+                <div class="stat-label">Connections</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">⌛</div>
+                <div class="stat-value">3.8</div>
+                <div class="stat-label">Avg. Rating</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function logout() {
+            alert("You have been logged out successfully. Redirecting to home page...");
+            // In a real app, this would redirect to login page
+            // window.location.href = "/logout";
+        }
+    </script>
+</body>
+</html>
